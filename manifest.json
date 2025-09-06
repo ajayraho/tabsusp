@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "TabSusp",
+  "version": "1.5",
+  "description": "Suspend tabs with two modes. Created by Ajit.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "idle",
+    "contextMenus",
+    "declarativeNetRequest",
+    "scripting",
+    "system.memory",
+    "windows"
+  ],
+  "icons": {
+    "16": "16x16.png",
+    "48": "48x48.png",
+    "128": "128x128.png"
+  },
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "TabSusp"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "suspend_all_tabs": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Suspend all tabs in the current window"
+    }
+  }
+}
